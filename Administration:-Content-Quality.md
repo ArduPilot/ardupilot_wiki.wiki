@@ -21,4 +21,4 @@ You can run a link checker at build time using sphinx. To do this, navigate to t
 make linkcheck
 ```
 
-A link report will be created in **/build/output.txt**
+A link report will be created in **/build/linkcheck/output.txt**
